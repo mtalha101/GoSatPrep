@@ -114,23 +114,23 @@ As the **Lead Frontend Developer**, I was responsible for:
 
 ### 📱 For Students
 
-| Feature                   | Description                                                       |
-| ------------------------- | ----------------------------------------------------------------- |
-| **AI Tutor**              | On-demand assistance with hints, explanations, and concept breakdowns |
-| **Personalized Study Plans** | Adaptive learning paths based on assessment results            |
-| **Practice Tests**        | Topic-specific practice with instant feedback and explanations    |
-| **Full Mock Tests**       | Timed, full-length SAT simulations with adaptive modules          |
-| **Progress Dashboard**    | Track performance, study streaks, and XP progression              |
-| **Tips & Tricks**         | Curated SAT strategies and test-taking techniques                 |
+| Feature                      | Description                                                           |
+| ---------------------------- | --------------------------------------------------------------------- |
+| **AI Tutor**                 | On-demand assistance with hints, explanations, and concept breakdowns |
+| **Personalized Study Plans** | Adaptive learning paths based on assessment results                   |
+| **Practice Tests**           | Topic-specific practice with instant feedback and explanations        |
+| **Full Mock Tests**          | Timed, full-length SAT simulations with adaptive modules              |
+| **Progress Dashboard**       | Track performance, study streaks, and XP progression                  |
+| **Tips & Tricks**            | Curated SAT strategies and test-taking techniques                     |
 
 ### 🎮 Gamification Features
 
-| Feature              | Description                                    |
-| -------------------- | ---------------------------------------------- |
-| **XP System**        | Earn XP for lessons (10), practice (2/correct), mock tests (5/correct) |
-| **Study Streaks**    | Daily activity tracking with streak preservation |
-| **Level Progression** | Level up based on accumulated XP              |
-| **Achievements**     | Unlock badges for milestones and accomplishments |
+| Feature               | Description                                                            |
+| --------------------- | ---------------------------------------------------------------------- |
+| **XP System**         | Earn XP for lessons (10), practice (2/correct), mock tests (5/correct) |
+| **Study Streaks**     | Daily activity tracking with streak preservation                       |
+| **Level Progression** | Level up based on accumulated XP                                       |
+| **Achievements**      | Unlock badges for milestones and accomplishments                       |
 
 ### 💎 Premium Features
 
@@ -153,7 +153,7 @@ As the **Lead Frontend Developer**, I was responsible for:
 ├─────────────────────────────────────────────────────────────────────┤
 │                                                                     │
 │  ┌──────────────────────────────────────────────────────────┐       │
-│  │                    React Web App                          │       │
+│  │                    React Web App                         │       │
 │  │          (Vite + TypeScript + Tailwind CSS)              │       │
 │  └──────────────────────────┬───────────────────────────────┘       │
 │                             │                                       │
@@ -162,7 +162,7 @@ As the **Lead Frontend Developer**, I was responsible for:
 │  ┌───────────▼───────────┐  │  ┌───────────▼───────────┐            │
 │  │   React Context API   │  │  │    React Router       │            │
 │  │   (State Management)  │  │  │    (Navigation)       │            │
-│  └───────────┬───────────┘  │  └─────────────────────────┘          │
+│  └───────────┬───────────┘  │  └───────────────────────┘            │
 │              │              │                                       │
 │    ┌─────────┼─────────┬────┴────────┐                              │
 │    │         │         │             │                              │
@@ -345,44 +345,44 @@ MOCK_TEST_CORRECT_ANSWER: 5 XP
 
 ### Frontend
 
-| Technology        | Purpose                          |
-| ----------------- | -------------------------------- |
-| React 18.2        | UI framework with concurrent features |
-| TypeScript 5.0+   | Type-safe development            |
-| Vite 5.0          | Build tool and dev server        |
-| Tailwind CSS      | Utility-first styling            |
-| React Router 6    | Client-side routing              |
-| Lucide React      | Icon library                     |
+| Technology      | Purpose                               |
+| --------------- | ------------------------------------- |
+| React 18.2      | UI framework with concurrent features |
+| TypeScript 5.0+ | Type-safe development                 |
+| Vite 5.0        | Build tool and dev server             |
+| Tailwind CSS    | Utility-first styling                 |
+| React Router 6  | Client-side routing                   |
+| Lucide React    | Icon library                          |
 
 ### Backend & Database
 
-| Technology         | Purpose                       |
-| ------------------ | ----------------------------- |
-| Firebase Firestore | Real-time NoSQL database      |
-| Firebase Auth      | Authentication (Email, Google)|
-| Firebase Analytics | User behavior tracking        |
+| Technology         | Purpose                        |
+| ------------------ | ------------------------------ |
+| Firebase Firestore | Real-time NoSQL database       |
+| Firebase Auth      | Authentication (Email, Google) |
+| Firebase Analytics | User behavior tracking         |
 
 ### Payments & Subscriptions
 
-| Technology      | Purpose                            |
-| --------------- | ---------------------------------- |
-| RevenueCat      | Web subscription management        |
+| Technology | Purpose                     |
+| ---------- | --------------------------- |
+| RevenueCat | Web subscription management |
 
 ### Analytics & Monitoring
 
-| Technology       | Purpose                    |
-| ---------------- | -------------------------- |
-| Hotjar           | Session recordings & heatmaps |
-| Meta Pixel       | Conversion tracking        |
-| Firebase Analytics | User analytics           |
+| Technology         | Purpose                       |
+| ------------------ | ----------------------------- |
+| Hotjar             | Session recordings & heatmaps |
+| Meta Pixel         | Conversion tracking           |
+| Firebase Analytics | User analytics                |
 
 ### Development Tools
 
-| Technology   | Purpose                       |
-| ------------ | ----------------------------- |
-| ESLint       | Code linting                  |
-| PostCSS      | CSS processing                |
-| React Markdown | Markdown rendering          |
+| Technology     | Purpose            |
+| -------------- | ------------------ |
+| ESLint         | Code linting       |
+| PostCSS        | CSS processing     |
+| React Markdown | Markdown rendering |
 
 ---
 
